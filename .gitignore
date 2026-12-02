@@ -1,0 +1,7 @@
+obj/
+webserv
+.DS_Store
+*.o
+*.d
+www/site1/uploads/*
+!www/site1/uploads/.gitkeep
